@@ -22,7 +22,7 @@ const players = [
     nationality: "France",
     jerseyNumber: 7,
     age: 25,
-    imageUrl: "public/ron2ny1sxmnrrqlxgnak.avif",
+    imageUrl: "/ron2ny1sxmnrrqlxgnak.avif",
   },
   {
     name: "Erling Haaland",
@@ -30,7 +30,7 @@ const players = [
     nationality: "Norway",
     jerseyNumber: 9,
     age: 24,
-    imageUrl: "public/https___sportsmole-media-prod.s3.gra.io.cloud.ovh.net_24_39_erling-haaland.webp",
+    imageUrl: "/https___sportsmole-media-prod.s3.gra.io.cloud.ovh.net_24_39_erling-haaland.webp",
   },
   {
     name: "Virgil van Dijk",
@@ -46,7 +46,7 @@ const players = [
     nationality: "South Korea",
     jerseyNumber: 7,
     age: 31,
-    imageUrl: "public/BFA_2023_-2_Heung-Min_Son_(cropped).jpg",
+    imageUrl: "/BFA_2023_-2_Heung-Min_Son_(cropped).jpg",
   },
 ];
 
